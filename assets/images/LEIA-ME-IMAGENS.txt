@@ -1,0 +1,42 @@
+# Belle & Co — Pasta de Imagens
+# assets/images/
+
+## Imagens necessárias para o site
+
+Coloque as imagens abaixo nesta pasta.
+Os nomes dos arquivos devem ser exatamente os listados.
+
+---
+
+### Imagens do Site
+
+| Arquivo               | Onde é usado            | Tamanho recomendado | Observação                           |
+|-----------------------|-------------------------|---------------------|--------------------------------------|
+| hero-bg.jpg           | Fundo do Hero           | 1920×1080 px        | Foto do salão ou imagem premium      |
+| sobre.jpg             | Seção Sobre             | 800×600 px          | Interior do salão / equipe           |
+| araguaia.jpg          | Card Unidade Araguaia   | 800×560 px          | Foto da loja Araguaia Shopping       |
+| passeio.jpg           | Card Unidade Passeio    | 800×560 px          | Foto da loja Passeio das Águas       |
+| cta-bg.jpg            | Fundo CTA Final         | 1920×800 px         | Foto de ambiente / beleza premium    |
+| logo.png              | Cabeçalho / Footer      | 300×150 px          | Logo Belle & Co fundo transparente   |
+| og-image.jpg          | Compartilhamento social | 1200×630 px         | Imagem para redes sociais / WhatsApp |
+| favicon.ico           | Aba do navegador        | 32×32 px            | Ícone do site                        |
+
+---
+
+### Como substituir as imagens de placeholder
+
+Atualmente o site usa imagens do Unsplash como placeholder.
+Quando tiver as fotos reais, substitua os `src` no HTML:
+
+  hero-bg     → no CSS: url('../images/hero-bg.jpg')
+  sobre       → <img src="assets/images/sobre.jpg" ...>
+  araguaia    → <img src="assets/images/araguaia.jpg" ...>
+  passeio     → <img src="assets/images/passeio.jpg" ...>
+  cta-bg      → no CSS: url('../images/cta-bg.jpg')
+
+---
+
+### Dicas de qualidade
+- Salve as fotos em JPG com qualidade 80–85% para equilibrar qualidade e velocidade
+- Use ferramentas como TinyPNG (tinypng.com) para comprimir sem perder qualidade
+- O favicon.ico pode ser gerado em: favicon.io

@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════════════
+       RESOURCE HINTS — Conexões antecipadas (performance)
+  ═══════════════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="dns-prefetch" href="https://api.whatsapp.com" />
+  <link rel="dns-prefetch" href="https://www.instagram.com" />
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+
+  <!-- Preload: hero background (LCP crítico) -->
+  <link rel="preload" href="assets/images/hero-bg.png" as="image" fetchpriority="high" />
+
+  <!-- ═══════════════════════════════════════════════════
+       SEO — META TAGS PRINCIPAIS
+  ═══════════════════════════════════════════════════ -->
+  <title>Belle & Co | Salão Express Premium em Goiânia – Sem Hora Marcada</title>
+  <meta name="description" content="Belle & Co – Salão Express premium em Goiânia. Sem hora marcada. Mechas, colorações, manicure, sobrancelhas, extensão de cílios e estética. Passeio das Águas e Araguaia Shopping." />
+  <meta name="keywords" content="salão de beleza Goiânia, salão express Goiânia, Belle Co Goiânia, sem hora marcada Goiânia, mechas balayage Goiânia, coloração cabelo Goiânia, manicure pedicure Goiânia, design sobrancelhas Goiânia, extensão cílios Goiânia, estética facial Goiânia, salão shopping Goiânia, Passeio das Águas salão, Araguaia Shopping salão, salão beleza premium Goiânia" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Belle & Co" />
+  <meta name="theme-color" content="#134427" />
+  <link rel="canonical" href="https://www.belleeco.com.br/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.belleeco.com.br/" />
+
+  <!-- SEO Local — Geolocalização (Goiânia - GO) -->
+  <meta name="geo.region" content="BR-GO" />
+  <meta name="geo.placename" content="Goiânia, Goiás, Brasil" />
+  <meta name="geo.position" content="-16.686891;-49.264794" />
+  <meta name="ICBM" content="-16.686891, -49.264794" />
+
+  <!-- ═══════════════════════════════════════════════════
+       OPEN GRAPH — Compartilhamento em redes sociais
+  ═══════════════════════════════════════════════════ -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:locale"      content="pt_BR" />
+  <meta property="og:site_name"   content="Belle & Co" />
+  <meta property="og:url"         content="https://www.belleeco.com.br/" />
+  <meta property="og:title"       content="Belle & Co | Salão Express Premium em Goiânia – Sem Hora Marcada" />
+  <meta property="og:description" content="Beleza sem espera. Mechas, colorações, manicure, sobrancelhas e muito mais — sem hora marcada. Duas unidades em Goiânia: Passeio das Águas e Araguaia Shopping." />
+  <meta property="og:image"       content="https://www.belleeco.com.br/assets/images/hero-bg.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"    content="Belle & Co – Salão Express Premium em Goiânia" />
+
+  <!-- ═══════════════════════════════════════════════════
+       TWITTER / X CARDS
+  ═══════════════════════════════════════════════════ -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Belle & Co | Salão Express Premium em Goiânia" />
+  <meta name="twitter:description" content="Beleza sem espera, sem hora marcada. Duas unidades em Goiânia nos principais shoppings." />
+  <meta name="twitter:image"       content="https://www.belleeco.com.br/assets/images/hero-bg.png" />
+  <meta name="twitter:image:alt"   content="Belle & Co – Salão Express Premium em Goiânia" />
+
+  <!-- ═══════════════════════════════════════════════════
+       FAVICON & ÍCONES
+  ═══════════════════════════════════════════════════ -->
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="assets/images/logo.png" />
+
+  <!-- ═══════════════════════════════════════════════════
+       GOOGLE TAG MANAGER — Substituir GTM-XXXXXX pelo ID
+  ═══════════════════════════════════════════════════ -->
+  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXX');</script> -->
+
+  <!-- ═══════════════════════════════════════════════════
+       GOOGLE ANALYTICS 4 — Substituir G-XXXXXXXXXX pelo ID
+  ═══════════════════════════════════════════════════ -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script> -->
+
+  <!-- ═══════════════════════════════════════════════════
+       META PIXEL — Substituir XXXXXXXXXXXXXXXX pelo Pixel ID
+  ═══════════════════════════════════════════════════ -->
+  <!-- <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','XXXXXXXXXXXXXXXX');
+    fbq('track','PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXXX&ev=PageView&noscript=1"/>
+  </noscript> -->
+
+  <!-- ═══════════════════════════════════════════════════
+       CSS EXTERNO (CDN)
+  ═══════════════════════════════════════════════════ -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" crossorigin />
+
+  <!-- CSS do site -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- ═══════════════════════════════════════════════════
+       SCHEMA.ORG — DADOS ESTRUTURADOS (JSON-LD)
+       Entendido pelo Google para resultados ricos
+  ═══════════════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BeautySalon",
+        "@id": "https://www.belleeco.com.br/#organization",
+        "name": "Belle & Co",
+        "alternateName": "Belle & Co Salão Express",
+        "description": "Salão Express premium em Goiânia. Sem hora marcada. Mechas, colorações, manicure, sobrancelhas, extensão de cílios e estética facial.",
+        "url": "https://www.belleeco.com.br/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.belleeco.com.br/assets/images/logo.png",
+          "width": 300,
+          "height": 150
+        },
+        "image": "https://www.belleeco.com.br/assets/images/hero-bg.png",
+        "priceRange": "$$",
+        "currenciesAccepted": "BRL",
+        "paymentAccepted": "Dinheiro, Cartão de Crédito, Cartão de Débito, PIX",
+        "areaServed": {
+          "@type": "City",
+          "name": "Goiânia",
+          "sameAs": "https://www.wikidata.org/wiki/Q166715"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "500",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "sameAs": [
+          "https://www.instagram.com/belleeco.passeiodasaguas"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de Beleza",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cabelo e Coloração" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manicure e Pedicure" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Design de Sobrancelhas" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Extensão de Cílios" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estética Facial" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estética Corporal" } }
+          ]
+        }
+      },
+      {
+        "@type": "BeautySalon",
+        "@id": "https://www.belleeco.com.br/#araguaia",
+        "name": "Belle & Co – Araguaia Shopping",
+        "parentOrganization": { "@id": "https://www.belleeco.com.br/#organization" },
+        "url": "https://www.belleeco.com.br/",
+        "telephone": "+556291901515",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. 44, 399",
+          "addressLocality": "Goiânia",
+          "addressRegion": "GO",
+          "postalCode": "74063-010",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -16.6869,
+          "longitude": -49.2648
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+            "opens": "08:00",
+            "closes": "20:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Sunday"],
+            "opens": "08:30",
+            "closes": "16:30"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+556291901515",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese",
+          "contactOption": "TollFree"
+        }
+      },
+      {
+        "@type": "BeautySalon",
+        "@id": "https://www.belleeco.com.br/#passeio",
+        "name": "Belle & Co – Passeio das Águas Shopping",
+        "parentOrganization": { "@id": "https://www.belleeco.com.br/#organization" },
+        "url": "https://www.belleeco.com.br/",
+        "telephone": "+5562983355000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Perimetral Norte, 8303",
+          "addressLocality": "Goiânia",
+          "addressRegion": "GO",
+          "postalCode": "74573-260",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -16.6297,
+          "longitude": -49.2484
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+            "opens": "10:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Sunday"],
+            "opens": "12:00",
+            "closes": "20:00"
+          }
+        ],
+        "sameAs": "https://www.instagram.com/belleeco.passeiodasaguas",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+5562983355000",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.belleeco.com.br/#website",
+        "url": "https://www.belleeco.com.br/",
+        "name": "Belle & Co",
+        "description": "Site oficial da Belle & Co – Salão Express Premium em Goiânia",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://www.belleeco.com.br/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.belleeco.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Serviços", "item": "https://www.belleeco.com.br/#servicos" },
+          { "@type": "ListItem", "position": 3, "name": "Unidades", "item": "https://www.belleeco.com.br/#unidades" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     GOOGLE TAG MANAGER (noscript — logo após <body>)
+     Substituir GTM-XXXXXX pelo seu ID
+═══════════════════════════════════════════ -->
+<!-- <noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXX"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript> -->
+
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR — BARRA DE NAVEGAÇÃO
+═══════════════════════════════════════════ -->
+<nav id="navbar" class="navbar navbar-expand-lg">
+  <div class="container">
+
+    <!-- Logo / Nome da marca -->
+    <a class="navbar-brand" href="#hero" aria-label="Belle & Co – Página inicial">
+      <img src="assets/images/logo-verde.png"
+           alt="Belle & Co – Salão Express"
+           class="navbar-logo"
+           width="1200" height="630"
+           fetchpriority="high"
+           decoding="async" />
+    </a>
+
+    <!-- Botão hamburguer (mobile) -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links de navegação -->
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#historia">Nossa História</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#combos">Combos</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#unidades">Unidades</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#horarios">Horários</a></li>
+        <li class="nav-item"><a class="nav-link-belle nav-link" href="#depoimentos">Avaliações</a></li>
+        <li class="nav-item ms-lg-2">
+          <button class="btn-belle-primary btn-sm" onclick="openUnitModal()">
+            <i class="bi bi-calendar2-check"></i> Agendar
+          </button>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+<!-- /navbar -->
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 1 — HERO
+═══════════════════════════════════════════ -->
+<section id="hero" aria-label="Apresentação Belle & Co">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-ornament" aria-hidden="true"></div>
+
+  <div class="container hero-content py-5 mt-5">
+    <div class="row justify-content-center justify-content-lg-start">
+      <div class="col-lg-7 col-xl-6 text-center text-lg-start">
+
+        <div class="hero-tag">Beleza & Estética Premium · Goiânia</div>
+
+        <h1 class="hero-headline">
+          Onde a sua<br>
+          <em>beleza floresce</em><br>
+          em todo o esplendor
+        </h1>
+
+        <p class="hero-sub">
+          Experiência premium em beleza, cuidados estéticos e bem-estar — com profissionais altamente qualificados e um ambiente que te acolhe com sofisticação.
+        </p>
+
+        <p class="hero-desc">
+          Duas unidades em Goiânia: Passeio das Águas Shopping e Araguaia Shopping. Agende seu horário e viva a diferença Belle & Co.
+        </p>
+
+        <div class="hero-ctas">
+          <button class="btn-belle-primary" onclick="openUnitModal()">
+            <i class="bi bi-calendar2-check"></i> Agendar horário
+          </button>
+          <button class="btn-belle-outline" onclick="openUnitModal()">
+            <i class="bi bi-whatsapp"></i> Falar no WhatsApp
+          </button>
+          <a href="#servicos" class="btn-belle-outline">
+            <i class="bi bi-sparkles"></i> Conhecer serviços
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <i class="bi bi-chevron-down" style="font-size:1.1rem"></i>
+    <span>Explorar</span>
+  </div>
+</section>
+<!-- /hero -->
+
+
+<!-- ═══════════════════════════════════════════
+     FAIXA — CONQUISTAS / NÚMEROS
+═══════════════════════════════════════════ -->
+<section id="numeros" aria-label="Conquistas Belle & Co">
+  <div class="container">
+    <div class="row g-0 text-center">
+
+      <div class="col-6 col-md-3 fade-up fade-up-delay-1">
+        <div class="numero-item">
+          <span class="numero-valor" data-target="5000" data-suffix="+">5.000+</span>
+          <span class="numero-label">Clientes Atendidas</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 fade-up fade-up-delay-2">
+        <div class="numero-item">
+          <span class="numero-valor" data-target="2">2</span>
+          <span class="numero-label">Unidades em Goiânia</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 fade-up fade-up-delay-3">
+        <div class="numero-item">
+          <span class="numero-valor" data-target="5" data-suffix=" anos">5 anos</span>
+          <span class="numero-label">De Excelência</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 fade-up fade-up-delay-4">
+        <div class="numero-item">
+          <span class="numero-valor" data-target="100" data-suffix="%">100%</span>
+          <span class="numero-label">De Satisfação</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /numeros -->
+
+<!-- divider: dark → offwhite -->
+<div class="section-divider" aria-hidden="true" style="background:#134427">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 L1440,60 L0,60 Z" fill="#FAF8F4"/>
+  </svg>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 2 — SOBRE
+═══════════════════════════════════════════ -->
+<section id="sobre" aria-labelledby="sobre-titulo">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Imagem -->
+      <div class="col-lg-5 fade-up">
+        <div class="sobre-img-wrap">
+          <img
+            src="assets/images/sobre.png"
+            alt="Ambiente interno da Belle & Co – salão de beleza premium em Goiânia"
+            class="sobre-img-main"
+            width="800" height="600"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="sobre-badge" aria-hidden="true">
+            <span class="num">+5</span>
+            <span class="lbl">anos de<br>excelência</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="col-lg-7 fade-up fade-up-delay-2">
+        <span class="section-label">Sobre a Belle & Co</span>
+        <h2 id="sobre-titulo" class="section-title">
+          Beleza com propósito,<br>cuidado com <span>alma</span>
+        </h2>
+        <div class="gold-line left"></div>
+
+        <p class="mb-4" style="color:var(--cinza-texto); font-size:0.98rem; line-height:1.8;">
+          A <strong style="color:var(--verde-escuro)">Belle & Co</strong> nasceu do desejo genuíno de oferecer muito mais do que serviços de beleza. Somos um espaço onde cada cliente é recebida com atenção exclusiva, cuidados personalizados e um ambiente que inspira confiança, sofisticação e bem-estar real.
+        </p>
+
+        <p class="mb-4" style="color:var(--cinza-texto); font-size:0.98rem; line-height:1.8;">
+          Com unidades estrategicamente localizadas nos principais shoppings de Goiânia — Passeio das Águas e Araguaia — nosso compromisso é claro: transformar sua experiência de beleza em um momento de renovação, autoestima elevada e prazer verdadeiro.
+        </p>
+
+        <div class="mb-4">
+          <div class="sobre-valor">
+            <div class="sobre-valor-icon"><i class="bi bi-gem"></i></div>
+            <p><strong>Excelência em cada detalhe</strong> — Da recepção à finalização, cada passo é pensado para superar suas expectativas.</p>
+          </div>
+          <div class="sobre-valor">
+            <div class="sobre-valor-icon"><i class="bi bi-people-fill"></i></div>
+            <p><strong>Profissionais apaixonados</strong> — Equipe treinada, atualizada e comprometida com os melhores resultados para você.</p>
+          </div>
+          <div class="sobre-valor">
+            <div class="sobre-valor-icon"><i class="bi bi-heart-fill"></i></div>
+            <p><strong>Seu bem-estar em primeiro lugar</strong> — Ambiente acolhedor, produtos premium e atenção individualizada em cada visita.</p>
+          </div>
+        </div>
+
+        <button class="btn-belle-verde" onclick="openUnitModal()">
+          <i class="bi bi-calendar2-check"></i> Agende sua visita
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /sobre -->
+
+<!-- divider: offwhite → dark -->
+<div class="section-divider" aria-hidden="true" style="background:#FAF8F4">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,60 L1440,0 L1440,60 Z" fill="#134427"/>
+  </svg>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO — NOSSA HISTÓRIA / QUEM SOMOS
+═══════════════════════════════════════════ -->
+<section id="historia" aria-labelledby="historia-titulo">
+  <div class="container">
+
+    <div class="text-center fade-up">
+      <span class="section-label" style="color:var(--dourado-clr)">Quem Somos</span>
+      <h2 id="historia-titulo" class="section-title" style="color:var(--branco)">
+        Nossa <span style="color:var(--dourado-clr); font-style:italic;">História</span>
+      </h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="historia-content fade-up fade-up-delay-2">
+      <div class="historia-quote" aria-hidden="true">"</div>
+      <p class="historia-text">
+        Nascemos de um olhar atento às mulheres de Goiás. Percebemos que elas buscavam mais do que um serviço; buscavam ser vistas e valorizadas em sua complexidade. Criamos um conceito onde a sofisticação de um design de mechas e a precisão das colorações se encontram com a liberdade de não precisar de hora marcada. Com os melhores talentos do mercado e presença nos principais shoppings, provamos que o atendimento premium e o preço acessível podem, sim, caminhar juntos. Aqui, a sua beleza não espera — ela acontece no seu tempo.
+      </p>
+      <div class="historia-assinatura" aria-hidden="true">— Belle &amp; Co</div>
+    </div>
+
+  </div>
+</section>
+<!-- /historia -->
+
+<!-- divider: dark → white -->
+<div class="section-divider" aria-hidden="true" style="background:#134427">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 L1440,60 L0,60 Z" fill="#FFFFFF"/>
+  </svg>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 3 — SERVIÇOS
+═══════════════════════════════════════════ -->
+<section id="servicos" aria-labelledby="servicos-titulo">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label">Nossos Serviços</span>
+      <h2 id="servicos-titulo" class="section-title">
+        Cuidados completos para <span>realçar</span> sua beleza
+      </h2>
+      <div class="gold-line"></div>
+      <p class="section-subtitle mx-auto">
+        Do cabelo às unhas, da pele ao corpo — uma experiência completa de beleza e bem-estar com a qualidade que você merece.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-1">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-scissors" aria-hidden="true"></i></div>
+          <h3>Cabelo & Coloração</h3>
+          <p>Cortes modernos, colorações personalizadas, mechas, ombre, balayage e tratamentos capilares com produtos de alta performance para fios saudáveis e radiantes.</p>
+        </article>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-2">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-hand-index-thumb" aria-hidden="true"></i></div>
+          <h3>Manicure & Pedicure</h3>
+          <p>Acabamento impecável para mãos e pés. Esmaltação em gel, nail art exclusiva e tratamento completo de cutículas, com técnicas refinadas e produtos premium.</p>
+        </article>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-3">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-eye" aria-hidden="true"></i></div>
+          <h3>Design de Sobrancelhas</h3>
+          <p>Modelagem precisa que harmoniza com seu rosto, valorizando seu olhar. Henna, micropigmentação, laminação e técnicas exclusivas para sobrancelhas perfeitas.</p>
+        </article>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-1">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-stars" aria-hidden="true"></i></div>
+          <h3>Cílios & Extensões</h3>
+          <p>Volume, fio a fio, efeito natural ou glamouroso. Extensão de cílios realizada por especialistas para um olhar irresistível que dura semanas.</p>
+        </article>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-2">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-flower1" aria-hidden="true"></i></div>
+          <h3>Estética Facial</h3>
+          <p>Limpeza de pele profunda, hidratação facial, peeling, microagulhamento e tratamentos rejuvenescedores com tecnologias avançadas para uma pele radiante.</p>
+        </article>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-3">
+        <article class="service-card">
+          <div class="service-icon"><i class="bi bi-heart-pulse" aria-hidden="true"></i></div>
+          <h3>Estética Corporal</h3>
+          <p>Massagens relaxantes, drenagem linfática, tratamentos corporais emagrecedores e modeladores para um corpo cuidado, saudável e em forma.</p>
+        </article>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5 fade-up">
+      <p style="color:var(--cinza-texto); font-size:0.9rem; margin-bottom:1.25rem;">
+        Conheça a unidade mais próxima de você e descubra todos os nossos serviços.
+      </p>
+      <button class="btn-belle-primary" onclick="openUnitModal()">
+        <i class="bi bi-calendar2-check"></i> Agendar meu horário
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- /servicos -->
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO — COMBOS SEMANAIS
+═══════════════════════════════════════════ -->
+<section id="combos" aria-labelledby="combos-titulo">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label">Ofertas Especiais</span>
+      <h2 id="combos-titulo" class="section-title">
+        Combos <span>Semanais</span>
+      </h2>
+      <div class="gold-line"></div>
+      <p class="section-subtitle mx-auto">
+        Aproveite nossas promoções exclusivas de cada dia da semana. Beleza completa com o melhor custo-benefício.
+      </p>
+    </div>
+
+    <!-- Tabs por unidade -->
+    <ul class="nav nav-pills combos-tabs justify-content-center mb-4 gap-2 fade-up fade-up-delay-1"
+        id="combosTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="tab-araguaia-btn"
+                data-bs-toggle="pill" data-bs-target="#combos-araguaia"
+                type="button" role="tab"
+                aria-controls="combos-araguaia" aria-selected="true">
+          <i class="bi bi-geo-alt me-1" aria-hidden="true"></i> Araguaia Shopping
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-passeio-btn"
+                data-bs-toggle="pill" data-bs-target="#combos-passeio"
+                type="button" role="tab"
+                aria-controls="combos-passeio" aria-selected="false">
+          <i class="bi bi-geo-alt me-1" aria-hidden="true"></i> Passeio das Águas
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content fade-up fade-up-delay-2" id="combosTabContent">
+
+      <!-- Combos Araguaia -->
+      <div class="tab-pane fade show active" id="combos-araguaia"
+           role="tabpanel" aria-labelledby="tab-araguaia-btn">
+        <div class="row g-4 justify-content-center">
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-segunda-araguaia.png"
+                 alt="Combo Segunda – Belle & Co Araguaia Shopping"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-terca-araguaia.png"
+                 alt="Combo Terça – Belle & Co Araguaia Shopping"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-quarta-araguaia.png"
+                 alt="Combo Quarta – Belle & Co Araguaia Shopping"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-quinta-araguaia.png"
+                 alt="Combo Quinta – Belle & Co Araguaia Shopping"
+                 class="combo-img" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Combos Passeio -->
+      <div class="tab-pane fade" id="combos-passeio"
+           role="tabpanel" aria-labelledby="tab-passeio-btn">
+        <div class="row g-4 justify-content-center">
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-segunda-passeio.png"
+                 alt="Combo Segunda – Belle & Co Passeio das Águas"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-terca-passeio.png"
+                 alt="Combo Terça – Belle & Co Passeio das Águas"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-quarta-passeio.png"
+                 alt="Combo Quarta – Belle & Co Passeio das Águas"
+                 class="combo-img" loading="lazy" />
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <img src="assets/images/combo-quinta-passeio.png"
+                 alt="Combo Quinta – Belle & Co Passeio das Águas"
+                 class="combo-img" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5 fade-up">
+      <p style="color:var(--cinza-texto); font-size:0.88rem; margin-bottom:1.25rem;">
+        Valores podem variar. Consulte disponibilidade com sua unidade.
+      </p>
+      <button class="btn-belle-primary" onclick="openUnitModal()">
+        <i class="bi bi-calendar2-check"></i> Quero aproveitar
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- /combos -->
+
+<!-- divider: white → dark -->
+<div class="section-divider" aria-hidden="true" style="background:#FFFFFF">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,60 L1440,0 L1440,60 Z" fill="#134427"/>
+  </svg>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 4 — DIFERENCIAIS
+═══════════════════════════════════════════ -->
+<section id="diferenciais" aria-labelledby="dif-titulo">
+  <div class="container" style="position:relative;z-index:1">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label" style="color:var(--dourado-clr)">Por que Belle & Co</span>
+      <h2 id="dif-titulo" class="section-title" style="color:var(--branco)">
+        O que nos torna <span style="color:var(--dourado-clr); font-style:italic;">únicas</span>
+      </h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-1">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-person-check" aria-hidden="true"></i>
+          <h3>Atendimento Personalizado</h3>
+          <p>Cada cliente é única. Nosso atendimento é totalmente personalizado, respeitando seu estilo, preferências e necessidades individuais.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-2">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-award" aria-hidden="true"></i>
+          <h3>Profissionais Qualificados</h3>
+          <p>Equipe constantemente atualizada com os melhores treinamentos, técnicas e tendências do mercado nacional e internacional de beleza.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-3">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-building" aria-hidden="true"></i>
+          <h3>Localização Privilegiada</h3>
+          <p>Presença nos dois principais shoppings de Goiânia — Passeio das Águas e Araguaia — com fácil acesso, estacionamento e toda a comodidade.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-1">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-gem" aria-hidden="true"></i>
+          <h3>Ambiente Sofisticado</h3>
+          <p>Espaço cuidadosamente projetado para oferecer conforto, sofisticação e uma atmosfera acolhedora que transforma sua visita em ritual de prazer.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-2">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-patch-check" aria-hidden="true"></i>
+          <h3>Produtos Premium</h3>
+          <p>Trabalhamos exclusivamente com marcas de alta performance, garantindo resultados superiores, duradouros e seguros para sua saúde e beleza.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up fade-up-delay-3">
+        <div class="dif-card">
+          <i class="dif-icon bi bi-heart" aria-hidden="true"></i>
+          <h3>Experiência Completa</h3>
+          <p>Da recepção à finalização, cada momento na Belle & Co é pensado para que você se sinta especial, valorizada e completamente satisfeita.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /diferenciais -->
+
+<!-- divider: dark → cinza-claro -->
+<div class="section-divider" aria-hidden="true" style="background:#134427">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 L1440,60 L0,60 Z" fill="#F4F1EC"/>
+  </svg>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 5 — NOSSAS UNIDADES
+═══════════════════════════════════════════ -->
+<section id="unidades" aria-labelledby="unidades-titulo">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label">Nossas Unidades</span>
+      <h2 id="unidades-titulo" class="section-title">
+        Estamos onde <span>você está</span>
+      </h2>
+      <div class="gold-line"></div>
+      <p class="section-subtitle mx-auto">
+        Duas unidades em localizações estratégicas em Goiânia, para que você nunca fique longe de um momento Belle & Co.
+      </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- ── UNIDADE 1: ARAGUAIA SHOPPING ── -->
+      <div class="col-lg-6 fade-up fade-up-delay-1">
+        <article class="unidade-card">
+
+          <div class="unidade-img-wrap"
+               onclick="openUnitDetailModal('araguaia')"
+               role="button" tabindex="0"
+               aria-label="Ver detalhes da unidade Araguaia Shopping">
+            <img
+              src="assets/images/araguaia.png"
+              alt="Belle & Co – Araguaia Shopping, Goiânia GO"
+              width="800" height="560"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="unidade-img-overlay" aria-hidden="true">
+              <span><i class="bi bi-arrows-fullscreen"></i> Ver detalhes</span>
+            </div>
+          </div>
+
+          <div class="unidade-body">
+            <span class="unidade-badge">Unidade 1</span>
+            <h3>Araguaia Shopping</h3>
+            <ul class="unidade-info">
+              <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>R. 44, 399 — St. Central, Goiânia–GO, 74063-010</span></li>
+              <li><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Seg–Sáb: 08h às 20h30 | Dom: 08h30 às 16h30</span></li>
+              <li><i class="bi bi-whatsapp" aria-hidden="true"></i><span>(62) 9190-1515</span></li>
+            </ul>
+            <div class="unidade-actions">
+              <!-- ══ WHATSAPP ARAGUAIA ══ -->
+              <a href="https://api.whatsapp.com/send/?phone=556291901515"
+                 target="_blank" rel="noopener"
+                 class="btn-belle-primary"
+                 style="font-size:0.75rem; padding:0.7rem 1.2rem;"
+                 aria-label="WhatsApp Araguaia Shopping">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+              </a>
+              <button class="btn-belle-verde"
+                      onclick="openUnitDetailModal('araguaia')"
+                      style="font-size:0.75rem; padding:0.7rem 1.2rem;"
+                      aria-label="Ver mais sobre unidade Araguaia">
+                <i class="bi bi-info-circle" aria-hidden="true"></i> Ver mais
+              </button>
+            </div>
+          </div>
+
+        </article>
+      </div>
+      <!-- /unidade araguaia -->
+
+      <!-- ── UNIDADE 2: PASSEIO DAS ÁGUAS ── -->
+      <div class="col-lg-6 fade-up fade-up-delay-2">
+        <article class="unidade-card">
+
+          <div class="unidade-img-wrap"
+               onclick="openUnitDetailModal('passeio')"
+               role="button" tabindex="0"
+               aria-label="Ver detalhes da unidade Passeio das Águas Shopping">
+            <img
+              src="assets/images/passeio.png"
+              alt="Belle & Co – Passeio das Águas Shopping, Goiânia GO"
+              width="800" height="560"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="unidade-img-overlay" aria-hidden="true">
+              <span><i class="bi bi-arrows-fullscreen"></i> Ver detalhes</span>
+            </div>
+          </div>
+
+          <div class="unidade-body">
+            <span class="unidade-badge">Unidade 2</span>
+            <h3>Passeio das Águas</h3>
+            <ul class="unidade-info">
+              <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Av. Perimetral Norte, 8303, Goiânia–GO, 74573-260</span></li>
+              <li><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Seg–Sáb: 10h às 22h | Dom/Feriado: 12h às 20h</span></li>
+              <li><i class="bi bi-whatsapp" aria-hidden="true"></i><span>(62) 98335-5000</span></li>
+            </ul>
+            <div class="unidade-actions">
+              <!-- ══ WHATSAPP PASSEIO ══ -->
+              <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+                 target="_blank" rel="noopener"
+                 class="btn-belle-primary"
+                 style="font-size:0.75rem; padding:0.7rem 1.2rem;"
+                 aria-label="WhatsApp Passeio das Águas Shopping">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+              </a>
+              <button class="btn-belle-verde"
+                      onclick="openUnitDetailModal('passeio')"
+                      style="font-size:0.75rem; padding:0.7rem 1.2rem;"
+                      aria-label="Ver mais sobre unidade Passeio das Águas">
+                <i class="bi bi-info-circle" aria-hidden="true"></i> Ver mais
+              </button>
+            </div>
+          </div>
+
+        </article>
+      </div>
+      <!-- /unidade passeio -->
+
+    </div>
+  </div>
+</section>
+<!-- /unidades -->
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 6 — HORÁRIOS DE FUNCIONAMENTO
+═══════════════════════════════════════════ -->
+<section id="horarios" aria-labelledby="horarios-titulo">
+  <div class="container" style="position:relative;z-index:1">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label" style="color:var(--dourado-clr)">Horários de Funcionamento</span>
+      <h2 id="horarios-titulo" class="section-title" style="color:var(--branco)">
+        Estamos prontas para <span style="color:var(--dourado-clr); font-style:italic;">te receber</span>
+      </h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Araguaia -->
+      <div class="col-md-6 col-lg-5 fade-up fade-up-delay-1">
+        <div class="horario-unit">
+          <h3><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Araguaia Shopping</h3>
+          <div class="horario-row">
+            <span class="dia">Segunda a Sábado</span>
+            <span class="hora">08h00 – 20h30</span>
+          </div>
+          <div class="horario-row">
+            <span class="dia">Domingo</span>
+            <span class="hora">08h30 – 16h30</span>
+          </div>
+          <div class="mt-3 pt-2">
+            <a href="https://api.whatsapp.com/send/?phone=556291901515"
+               target="_blank" rel="noopener"
+               class="btn-belle-primary w-100"
+               style="justify-content:center;"
+               aria-label="Agendar na unidade Araguaia Shopping">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i> Agendar nesta unidade
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Passeio -->
+      <div class="col-md-6 col-lg-5 fade-up fade-up-delay-2">
+        <div class="horario-unit">
+          <h3><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Passeio das Águas</h3>
+          <div class="horario-row">
+            <span class="dia">Segunda a Sábado</span>
+            <span class="hora">10h00 – 22h00</span>
+          </div>
+          <div class="horario-row">
+            <span class="dia">Domingo e Feriados</span>
+            <span class="hora">12h00 – 20h00</span>
+          </div>
+          <div class="mt-3 pt-2">
+            <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+               target="_blank" rel="noopener"
+               class="btn-belle-primary w-100"
+               style="justify-content:center;"
+               aria-label="Agendar na unidade Passeio das Águas">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i> Agendar nesta unidade
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-4 fade-up" style="color:rgba(255,255,255,0.55); font-size:0.88rem; position:relative;z-index:1;">
+      <i class="bi bi-info-circle me-1" aria-hidden="true"></i>
+      Horários podem variar em datas comemorativas. Consulte nossa equipe pelo WhatsApp.
+    </p>
+
+  </div>
+</section>
+<!-- /horarios -->
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 7 — DEPOIMENTOS
+═══════════════════════════════════════════ -->
+<section id="depoimentos" aria-labelledby="depo-titulo">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label">Avaliações</span>
+      <h2 id="depo-titulo" class="section-title">
+        O que nossas clientes <span>dizem</span>
+      </h2>
+      <div class="gold-line"></div>
+      <p class="section-subtitle mx-auto">
+        A satisfação de quem confia em nós é o nosso maior reconhecimento.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-1">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>Simplesmente incrível! Fui fazer design de sobrancelhas e saí apaixonada com o resultado. O ambiente é lindo, a equipe é super atenciosa. Já virei cliente fiel!</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">A</div>
+            <div class="depo-author-info">
+              <strong>Ana Carolina M.</strong>
+              <span>Araguaia Shopping</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-2">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>Melhor salão que já fui em Goiânia. A coloração ficou exatamente como eu queria, os produtos são de qualidade e o atendimento é impecável do início ao fim.</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">F</div>
+            <div class="depo-author-info">
+              <strong>Fernanda L.</strong>
+              <span>Passeio das Águas</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-3">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>A extensão de cílios ficou perfeita! Natural, linda e durou muito. A profissional é extremamente cuidadosa e o espaço é sofisticado. Super recomendo a Belle & Co!</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">J</div>
+            <div class="depo-author-info">
+              <strong>Juliana R.</strong>
+              <span>Araguaia Shopping</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-1">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>Fiz a limpeza de pele e foi uma experiência maravilhosa. A esteticista explicou tudo com calma, o resultado foi incrível. Me sinto outra pessoa!</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">M</div>
+            <div class="depo-author-info">
+              <strong>Mariana C.</strong>
+              <span>Passeio das Águas</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-2">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>Atendimento nota 10! As meninas são muito competentes e o ambiente é super agradável. Fiz manicure e pedicure e amei cada detalhe. Voltarei com certeza!</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">P</div>
+            <div class="depo-author-info">
+              <strong>Patrícia O.</strong>
+              <span>Araguaia Shopping</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up fade-up-delay-3">
+        <blockquote class="depo-card">
+          <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <p>Um lugar especial que cuida de verdade. Fui indicada por uma amiga e me apaixonei. A qualidade dos serviços é diferente — dá pra sentir que cada uma se importa.</p>
+          <footer class="depo-author">
+            <div class="depo-avatar" aria-hidden="true">T</div>
+            <div class="depo-author-info">
+              <strong>Thais B.</strong>
+              <span>Passeio das Águas</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /depoimentos -->
+
+
+<!-- ═══════════════════════════════════════════
+     SEÇÃO 8 — CTA FINAL
+═══════════════════════════════════════════ -->
+<section id="cta-final" aria-labelledby="cta-titulo">
+  <div class="container cta-content fade-up">
+    <div class="ornament-divider mb-4" aria-hidden="true">
+      <span><i class="bi bi-flower1"></i></span>
+    </div>
+    <h2 id="cta-titulo" class="cta-title">
+      Você merece se sentir<br>
+      <em>extraordinariamente bela</em>
+    </h2>
+    <p class="cta-sub">
+      Dê a si mesma o presente de um cuidado verdadeiro. Agende agora e descubra por que tantas clientes em Goiânia confiam na Belle & Co para realçar sua beleza e elevar sua autoestima.
+    </p>
+    <button class="btn-belle-primary"
+            style="font-size:0.85rem; padding:1rem 2.5rem;"
+            onclick="openUnitModal()">
+      <i class="bi bi-calendar2-check me-1" aria-hidden="true"></i>
+      Agendar meu horário agora
+    </button>
+  </div>
+</section>
+<!-- /cta-final -->
+
+
+<!-- ═══════════════════════════════════════════
+     RODAPÉ
+═══════════════════════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Coluna: Marca -->
+      <div class="col-lg-4">
+        <div class="footer-brand">Belle & Co</div>
+        <p class="footer-tagline">Beleza & Estética Premium · Goiânia</p>
+        <p class="footer-desc">
+          Experiência premium em beleza, cuidados estéticos e bem-estar em Goiânia. Duas unidades para melhor atendê-la.
+        </p>
+        <nav class="social-icons" aria-label="Redes sociais">
+          <!-- ══ INSTAGRAM — atualizar link ══ -->
+          <a href="https://instagram.com/belleeco.passeiodasaguas"
+             target="_blank" rel="noopener"
+             class="social-icon" aria-label="Instagram Belle & Co">
+            <i class="bi bi-instagram" aria-hidden="true"></i>
+          </a>
+          <!-- ══ WHATSAPP GERAL ══ -->
+          <a href="https://api.whatsapp.com/send/?phone=556291901515"
+             target="_blank" rel="noopener"
+             class="social-icon" aria-label="WhatsApp Belle & Co">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          </a>
+          <!-- Facebook: descomentar quando tiver perfil -->
+          <!-- <a href="#" class="social-icon" aria-label="Facebook Belle & Co"><i class="bi bi-facebook"></i></a> -->
+          <!-- TikTok: descomentar quando tiver perfil -->
+          <!-- <a href="#" class="social-icon" aria-label="TikTok Belle & Co"><i class="bi bi-tiktok"></i></a> -->
+        </nav>
+      </div>
+
+      <!-- Coluna: Links rápidos -->
+      <div class="col-sm-6 col-lg-2">
+        <p class="footer-title">Navegação</p>
+        <ul class="footer-links">
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#historia">Nossa História</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#combos">Combos Semanais</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#unidades">Unidades</a></li>
+          <li><a href="#horarios">Horários</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna: Unidade Araguaia -->
+      <div class="col-sm-6 col-lg-3">
+        <p class="footer-title">Araguaia Shopping</p>
+        <address style="font-style:normal;">
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <span>R. 44, 399 – St. Central<br>Goiânia–GO, 74063-010</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-clock-fill" aria-hidden="true"></i>
+            <span>Seg–Sáb: 08h–20h30<br>Dom: 08h30–16h30</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <span>
+              <a href="https://api.whatsapp.com/send/?phone=556291901515"
+                 target="_blank" rel="noopener"
+                 style="color:rgba(255,255,255,0.55);">
+                (62) 9190-1515
+              </a>
+            </span>
+          </div>
+        </address>
+      </div>
+
+      <!-- Coluna: Unidade Passeio -->
+      <div class="col-sm-6 col-lg-3">
+        <p class="footer-title">Passeio das Águas</p>
+        <address style="font-style:normal;">
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <span>Av. Perimetral Norte, 8303<br>Goiânia–GO, 74573-260</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-clock-fill" aria-hidden="true"></i>
+            <span>Seg–Sáb: 10h–22h<br>Dom/Fer: 12h–20h</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <span>
+              <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+                 target="_blank" rel="noopener"
+                 style="color:rgba(255,255,255,0.55);">
+                (62) 98335-5000
+              </a>
+            </span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-instagram" aria-hidden="true"></i>
+            <span>
+              <a href="https://instagram.com/belleeco.passeiodasaguas"
+                 target="_blank" rel="noopener"
+                 style="color:rgba(255,255,255,0.55);">
+                @belleeco.passeiodasaguas
+              </a>
+            </span>
+          </div>
+        </address>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="footer-copy mb-0">© 2025 Belle & Co — Beleza e Estética. Todos os direitos reservados.</p>
+      <p class="footer-copy mb-0">Goiânia · Goiás · Brasil</p>
+    </div>
+
+    <div class="text-center mt-3">
+      <a href="#" target="_blank" rel="noopener" class="footer-dev-credit" aria-label="Desenvolvido por MSD">
+        <!-- Substituir src pela imagem do MSD e href pelo link -->
+        Desenvolvido por <strong>MSD</strong>
+      </a>
+    </div>
+  </div>
+</footer>
+<!-- /footer -->
+
+
+<!-- ═══════════════════════════════════════════
+     WHATSAPP — BOTÃO FLUTUANTE
+═══════════════════════════════════════════ -->
+<div class="wpp-float">
+  <div class="wpp-float-btn"
+       onclick="openUnitModal()"
+       role="button" tabindex="0"
+       aria-label="Falar no WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </div>
+</div>
+
+<!-- Botão Voltar ao Topo -->
+<button id="backToTop" aria-label="Voltar ao topo da página">
+  <i class="bi bi-chevron-up" aria-hidden="true"></i>
+</button>
+
+
+<!-- ═══════════════════════════════════════════
+     MODAL — ESCOLHA DE UNIDADE (CTA GERAL)
+     Aparece ao clicar nos botões principais
+═══════════════════════════════════════════ -->
+<div class="modal fade modal-belle" id="modalUnidade"
+     tabindex="-1"
+     aria-labelledby="modalUnidadeLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <div class="modal-title" id="modalUnidadeLabel">
+          <small>Belle & Co</small>
+          Escolha a unidade com a qual deseja falar
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="row g-3">
+
+          <!-- ══ UNIDADE ARAGUAIA ══ -->
+          <div class="col-md-6">
+            <div class="unit-option">
+              <h5><i class="bi bi-geo-alt-fill text-dourado me-1" aria-hidden="true"></i> Araguaia Shopping</h5>
+              <p>R. 44, 399 – St. Central, Goiânia • Seg–Sáb: 08h–20h30 | Dom: 08h30–16h30</p>
+              <div class="unit-option-actions">
+                <!-- ══ LINK WHATSAPP ARAGUAIA — editar aqui ══ -->
+                <a href="https://api.whatsapp.com/send/?phone=556291901515"
+                   target="_blank" rel="noopener" class="btn-wpp">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+                </a>
+                <!-- ══ LINK AGENDAMENTO ARAGUAIA — substituir href quando disponível ══ -->
+                <a href="https://api.whatsapp.com/send/?phone=556291901515"
+                   target="_blank" rel="noopener" class="btn-agenda">
+                  <i class="bi bi-calendar2-check" aria-hidden="true"></i> Agendar horário
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ UNIDADE PASSEIO ══ -->
+          <div class="col-md-6">
+            <div class="unit-option">
+              <h5><i class="bi bi-geo-alt-fill text-dourado me-1" aria-hidden="true"></i> Passeio das Águas</h5>
+              <p>Av. Perimetral Norte, 8303, Goiânia • Seg–Sáb: 10h–22h | Dom/Fer: 12h–20h</p>
+              <div class="unit-option-actions">
+                <!-- ══ LINK WHATSAPP PASSEIO — editar aqui ══ -->
+                <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+                   target="_blank" rel="noopener" class="btn-wpp">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+                </a>
+                <!-- ══ LINK AGENDAMENTO PASSEIO — substituir href quando disponível ══ -->
+                <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+                   target="_blank" rel="noopener" class="btn-agenda">
+                  <i class="bi bi-calendar2-check" aria-hidden="true"></i> Agendar horário
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- /modalUnidade -->
+
+
+<!-- ═══════════════════════════════════════════
+     MODAL — DETALHE UNIDADE: ARAGUAIA SHOPPING
+═══════════════════════════════════════════ -->
+<div class="modal fade modal-belle" id="modalAraguaia"
+     tabindex="-1"
+     aria-labelledby="modalAraguaiaLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <div class="modal-title" id="modalAraguaiaLabel">
+          <small>Unidade 1</small>
+          Belle & Co – Araguaia Shopping
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <img
+          src="assets/images/araguaia.png"
+          alt="Belle & Co – Araguaia Shopping, Goiânia GO"
+          class="modal-unit-img"
+          width="800" height="220"
+          loading="lazy"
+          decoding="async"
+        />
+        <ul class="unidade-info mb-3">
+          <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>R. 44, 399 – St. Central, Goiânia–GO, 74063-010</span></li>
+          <li><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Seg–Sáb: 08h00 às 20h30 | Dom: 08h30 às 16h30</span></li>
+          <li><i class="bi bi-telephone-fill" aria-hidden="true"></i><span>(62) 9190-1515</span></li>
+        </ul>
+        <div class="modal-unit-actions">
+          <!-- ══ GOOGLE MAPS ARAGUAIA — substituir pelo link correto da loja ══ -->
+          <a href="https://maps.google.com/?q=Araguaia+Shopping+Goiania+GO"
+             target="_blank" rel="noopener" class="btn-maps">
+            <i class="bi bi-map-fill" aria-hidden="true"></i> Ir até a loja
+          </a>
+          <!-- ══ WHATSAPP ARAGUAIA ══ -->
+          <a href="https://api.whatsapp.com/send/?phone=556291901515"
+             target="_blank" rel="noopener" class="btn-wpp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+          </a>
+          <!-- ══ LINK AGENDAMENTO ARAGUAIA — substituir href quando disponível ══ -->
+          <a href="https://api.whatsapp.com/send/?phone=556291901515"
+             target="_blank" rel="noopener" class="btn-agenda">
+            <i class="bi bi-calendar2-check" aria-hidden="true"></i> Agendar horário
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- /modalAraguaia -->
+
+
+<!-- ═══════════════════════════════════════════
+     MODAL — DETALHE UNIDADE: PASSEIO DAS ÁGUAS
+═══════════════════════════════════════════ -->
+<div class="modal fade modal-belle" id="modalPasseio"
+     tabindex="-1"
+     aria-labelledby="modalPasseioLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <div class="modal-title" id="modalPasseioLabel">
+          <small>Unidade 2</small>
+          Belle & Co – Passeio das Águas
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <img
+          src="assets/images/passeio.png"
+          alt="Belle & Co – Passeio das Águas Shopping, Goiânia GO"
+          class="modal-unit-img"
+          width="800" height="220"
+          loading="lazy"
+          decoding="async"
+        />
+        <ul class="unidade-info mb-3">
+          <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Av. Perimetral Norte, 8303, Goiânia–GO, 74573-260</span></li>
+          <li><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Seg–Sáb: 10h às 22h | Dom/Feriado: 12h às 20h</span></li>
+          <li><i class="bi bi-telephone-fill" aria-hidden="true"></i><span>(62) 98335-5000</span></li>
+          <li><i class="bi bi-instagram" aria-hidden="true"></i><span>@belleeco.passeiodasaguas</span></li>
+        </ul>
+        <div class="modal-unit-actions">
+          <!-- ══ GOOGLE MAPS PASSEIO — substituir pelo link correto da loja ══ -->
+          <a href="https://maps.google.com/?q=Passeio+das+Aguas+Shopping+Goiania+GO"
+             target="_blank" rel="noopener" class="btn-maps">
+            <i class="bi bi-map-fill" aria-hidden="true"></i> Ir até a loja
+          </a>
+          <!-- ══ WHATSAPP PASSEIO ══ -->
+          <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+             target="_blank" rel="noopener" class="btn-wpp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+          </a>
+          <!-- ══ LINK AGENDAMENTO PASSEIO — substituir href quando disponível ══ -->
+          <a href="https://api.whatsapp.com/send/?phone=5562983355000"
+             target="_blank" rel="noopener" class="btn-agenda">
+            <i class="bi bi-calendar2-check" aria-hidden="true"></i> Agendar horário
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- /modalPasseio -->
+
+
+<!-- ═══════════════════════════════════════════
+     SCRIPTS — CARREGADOS NO FIM DO BODY
+═══════════════════════════════════════════ -->
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+<!-- JavaScript próprio do site -->
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

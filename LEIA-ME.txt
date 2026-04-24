@@ -1,0 +1,148 @@
+# Belle & Co — Site Institucional
+## Guia de Instalação e Estrutura do Projeto
+
+---
+
+## 📁 Estrutura de Arquivos
+
+```
+belleeco/
+├── index.html                    ← Página principal do site
+├── .htaccess                     ← Configurações Apache (HostGator)
+│
+└── assets/
+    ├── css/
+    │   └── style.css             ← Todos os estilos do site
+    │
+    ├── js/
+    │   └── main.js               ← Todo o JavaScript do site
+    │
+    └── images/
+        ├── LEIA-ME-IMAGENS.txt   ← Instruções sobre as imagens
+        ├── hero-bg.jpg           ← Foto de fundo do Hero
+        ├── sobre.jpg             ← Foto da seção Sobre
+        ├── araguaia.jpg          ← Foto da unidade Araguaia
+        ├── passeio.jpg           ← Foto da unidade Passeio das Águas
+        ├── cta-bg.jpg            ← Foto de fundo do CTA final
+        ├── logo.png              ← Logo Belle & Co (fundo transparente)
+        ├── og-image.jpg          ← Imagem para compartilhamento social
+        └── favicon.ico           ← Ícone da aba do navegador
+```
+
+---
+
+## 🚀 Como publicar na HostGator
+
+### Opção 1 — cPanel File Manager (mais simples)
+1. Acesse seu cPanel em `seudominio.com.br/cpanel`
+2. Vá em **Gerenciador de Arquivos**
+3. Navegue até a pasta `public_html`
+4. Faça upload de **todos os arquivos** mantendo a estrutura de pastas acima
+5. O site estará disponível em `seudominio.com.br`
+
+### Opção 2 — FTP (FileZilla)
+1. Abra o FileZilla
+2. Dados de conexão: Host / Usuário / Senha / Porta 21 (conforme cPanel → FTP)
+3. Arraste a pasta `belleeco/` para `public_html/`
+4. Confirme a transferência
+
+> **Importante:** Se o domínio já estiver configurado, suba os arquivos diretamente
+> dentro de `public_html/` (não crie uma subpasta extra).
+
+---
+
+## 🖼️ Imagens — O que preparar
+
+Antes de publicar, substitua as imagens placeholder pelas fotos reais.
+Consulte o arquivo `assets/images/LEIA-ME-IMAGENS.txt` para detalhes.
+
+| Arquivo        | Tamanho ideal  | Dica                              |
+|----------------|----------------|-----------------------------------|
+| hero-bg.jpg    | 1920×1080 px   | Foto premium do ambiente          |
+| sobre.jpg      | 800×600 px     | Interior do salão ou equipe       |
+| araguaia.jpg   | 800×560 px     | Foto da loja Araguaia Shopping    |
+| passeio.jpg    | 800×560 px     | Foto da loja Passeio das Águas    |
+| cta-bg.jpg     | 1920×800 px    | Foto de beleza / ambiente         |
+| logo.png       | 300×150 px     | Fundo transparente (PNG)          |
+| og-image.jpg   | 1200×630 px    | Usada no WhatsApp e redes sociais |
+| favicon.ico    | 32×32 px       | Gerar em favicon.io               |
+
+**Ferramentas gratuitas para comprimir:**
+- https://tinypng.com (PNG e JPG)
+- https://squoosh.app (converte para WebP)
+
+---
+
+## 🔧 Links para Editar
+
+Abra o `index.html` e procure pelos comentários `══ editar aqui ══`.
+
+### WhatsApp
+```
+Araguaia:  https://api.whatsapp.com/send/?phone=556291901515
+Passeio:   https://api.whatsapp.com/send/?phone=5562983355000
+```
+
+### Google Maps (substituir pelos links reais da loja no Google)
+```
+Araguaia:  href="https://maps.google.com/?q=..."
+Passeio:   href="https://maps.google.com/?q=..."
+```
+
+### Agendamento Online
+Quando tiver um sistema de agendamento (ex: Booksy, Trinks, etc.):
+- Substitua os `href` dos botões **"Agendar horário"** pelo link do sistema
+
+### Redes Sociais
+```
+Instagram Passeio: https://instagram.com/belleeco.passeiodasaguas
+Instagram Araguaia: (adicionar quando disponível)
+Facebook / TikTok:  descomente e adicione os links no HTML e no footer
+```
+
+---
+
+## 📊 Integrações de Marketing
+
+Todos os espaços já estão reservados no HTML com comentários claros.
+
+### Google Analytics 4
+Descomente o bloco `<!-- GA4 -->` no `<head>` do `index.html`
+e substitua `G-XXXXXXXXXX` pelo seu ID.
+
+### Google Tag Manager
+Descomente os dois blocos `<!-- GTM -->` (um no `<head>`, outro logo após `<body>`)
+e substitua `GTM-XXXXXX` pelo seu ID.
+
+### Meta Pixel (Facebook / Instagram Ads)
+Descomente o bloco `<!-- META PIXEL -->` no `<head>`
+e substitua `XXXXXXXXXXXXXXXX` pelo seu Pixel ID.
+
+---
+
+## 🔒 SSL (HTTPS)
+
+Após ativar o SSL gratuito na HostGator (Let's Encrypt):
+1. Abra o `.htaccess`
+2. Descomente as linhas de **Forçar HTTPS**
+3. Opcionalmente, descomente também o redirecionamento de **www → sem www**
+
+---
+
+## 🌐 Tecnologias Utilizadas
+
+| Tecnologia       | Versão  | Fonte         |
+|------------------|---------|---------------|
+| Bootstrap        | 5.3.2   | CDN jsDelivr  |
+| Bootstrap Icons  | 1.11.3  | CDN jsDelivr  |
+| Cormorant Garamond | —     | Google Fonts  |
+| Jost             | —       | Google Fonts  |
+
+Todas as dependências externas são carregadas via CDN —
+nenhum arquivo adicional precisa ser baixado.
+
+---
+
+## 📞 Suporte
+
+Dúvidas sobre a HostGator: https://suporte.hostgator.com.br
