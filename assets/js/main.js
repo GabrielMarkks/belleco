@@ -149,3 +149,64 @@ document.getElementById('backToTop').addEventListener('click', () => {
 
   counters.forEach(el => observer.observe(el));
 })();
+
+
+/* ═════════════════════════════════════════
+   CARROSSEL DE PRODUTOS — #produtos
+═════════════════════════════════════════ */
+(function initProdCarousel() {
+  const track    = document.getElementById('prodTrack');
+  if (!track) return;
+
+  const viewport = track.parentElement;
+  const cards    = Array.from(track.querySelectorAll('.prod-card'));
+  const dotsWrap = document.getElementById('prodDots');
+  const prevBtn  = document.getElementById('prodPrev');
+  const nextBtn  = document.getElementById('prodNext');
+  let current    = 0;
+
+  function visibleCount() {
+    if (window.innerWidth >= 992) return 3;
+    if (window.innerWidth >= 576) return 2;
+    return 1;
+  }
+
+  function maxIndex() {
+    return Math.max(0, cards.length - visibleCount());
+  }
+
+  function buildDots() {
+    dotsWrap.innerHTML = '';
+    const total = maxIndex() + 1;
+    for (let i = 0; i < total; i++) {
+      const btn = document.createElement('button');
+      btn.className = 'dot' + (i === current ? ' active' : '');
+      btn.setAttribute('aria-label', 'Ir para produto ' + (i + 1));
+      btn.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(btn);
+    }
+  }
+
+  function goTo(index) {
+    current = Math.max(0, Math.min(index, maxIndex()));
+    const gap    = 24; // 1.5rem gap
+    const cardW  = cards[0].offsetWidth + gap;
+    track.style.transform = `translateX(-${current * cardW}px)`;
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current >= maxIndex();
+    dotsWrap.querySelectorAll('.dot').forEach((d, i) =>
+      d.classList.toggle('active', i === current)
+    );
+  }
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  buildDots();
+  goTo(0);
+
+  window.addEventListener('resize', () => {
+    buildDots();
+    goTo(Math.min(current, maxIndex()));
+  });
+})()
